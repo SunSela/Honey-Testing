@@ -1,124 +1,115 @@
-import wildHoney500ml from "../assets/Image/Photo all Product SCW/500ml.jpg";
-import wildHoney100ml from "../assets/Image/Photo all Product SCW/100ml.jpg";
-import wildHoney1l from "../assets/Image/Photo all Product SCW/1l.jpg";
-import honeyComb from "../assets/Image/Photo all Product SCW/Honey Comb.jpg";
-import honeyTube from "../assets/Image/Photo all Product SCW/Honey Tube.jpg";
-import angelHoney from "../assets/Image/Photo all Product SCW/AngelHoney.jpg";
-import wildHoney200ml from "../assets/Image/Photo all Product SCW/200ml.jpg";
-import wildHoney2l from "../assets/Image/Photo all Product SCW/2l.jpg";
-import wildHoney5l from "../assets/Image/Photo all Product SCW/5l.jpg";
-import saveWildlifeHoney from "../assets/Image/Photo all Product SCW/Honey SaveWildlife.jpg";
-import birdNestDrink from "../assets/Image/Photo all Product SCW/Birdnestdirnk.png";
-import honeyToothpaste from "../assets/Image/Photo all Product SCW/toothpaste.jpg";
+import honeysavewildlife from "../assets/Image/Photo_all_Product/HoneySavewildlife.jpg";
+import honeyComb from "../assets/Image/Photo_all_Product/HoneyComb.jpg";
+import honeyTube from "../assets/Image/Photo_all_Product/HoneyTube.jpg";
+import angelHoney from "../assets/Image/Photo_all_Product/AngelHoney.jpg";
+import toothPaste from "../assets/Image/Photo_all_Product/toothpaste.jpg";
+import birdNest from "../assets/Image/Photo_all_Product/Birdnestdirnk.png";
+import honeyBigSize from "../assets/Image/Photo_all_Product/Honey_Bigsize.jpg";
+import beePollen from "../assets/Image/Photo_all_Product/beepolen.jpg";
+import beeswax from "../assets/Image/Photo_all_Product/Beeswax.jpg";
 
+// declare variable product
 const products = [
   {
     id: 1,
-    name: "Wild Forest Honey 500ml",
-    description: "Pure Cambodian wild honey in a convenient 500ml bottle.",
-    price: "00",
+    name: "Honey Save Wildlife",
+    description: " Is a good chooise for healthy and  life style 500ml bottle.",
+    price: "10",
     category: "Raw Wild Honey",
     label: "BESTSELLER",
-    image: wildHoney500ml,
+    image: honeysavewildlife,
+    sizes: [
+      { size: "100ml", price: 5 },
+      { size: "200ml", price: 20 },
+      { size: "500ml", price: 35 },
+    ],
   },
   {
     id: 2,
     name: "Raw Honeycomb",
     description: "Natural honeycomb carefully preserved in its own wax cells.",
-    price: "00",
+    price: "5.95",
     category: "Raw Honeycomb",
     label: "FOREST PURE",
     image: honeyComb,
+    hideSizeSelector: true,
   },
   {
     id: 3,
     name: "Honey Tube",
     description: "Portable Save Wildlife honey in an easy-to-use tube.",
-    price: "00",
+    price: "1.50",
     category: "Honey Tube",
     label: "SPRING BATCH",
     image: honeyTube,
+    hideSizeSelector: true,
   },
   {
     id: 4,
-    name: " Honey Savewildlife 1L",
+    name: "Angel Honey",
     description: "Pure Save Wildlife honey in a family-size 1-liter bottle.",
-    price: "00",
+    price: "6.00",
     category: "Raw Wild Honey",
     label: "DARK AMBER",
-    image: wildHoney1l,
+    image: angelHoney,
+    sizes: [
+      { size: "500g", price: 3.2 },
+      { size: "1000g", price: 6 },
+    ],
   },
   {
     id: 5,
-    name: "Angel Honey",
+    name: "Toothpaste",
     description: "Smooth honey in a convenient squeeze bottle.",
-    price: "00",
+    price: "1.75",
     category: "Squeeze Bottle",
     label: "SMALL BATCH",
-    image: angelHoney,
+    image: toothPaste,
+    hideSizeSelector: true,
   },
   {
     id: 6,
-    name: "Honey Savewild life 100ml",
+    name: "Bird Nest Drink",
     description: "Pure Cambodian wild honey in a handy 100ml jar.",
-    price: "00",
+    price: "2.50",
     category: "Raw Wild Honey",
     label: "NEW ARRIVAL",
-    image: wildHoney100ml,
+    image: birdNest,
+    hideSizeSelector: true,
   },
   {
     id: 7,
-    name: "Honey Savewild life 200ml",
-    description: "Pure Cambodian wild honey in a compact 200ml jar.",
-    price: "00",
+    name: "Honey Big Size",
+    description: "Pure Cambodian wild honey available in 1L, 2L, and 5L sizes.",
+    price: "7.50",
     category: "Raw Wild Honey",
-    label: "PURE HONEY",
-    image: wildHoney200ml,
+    label: "BIG SIZE",
+    image: honeyBigSize,
+    sizes: [
+      { size: "1L", price: 7.5 },
+      { size: "2L", price: 14.5 },
+      { size: "5L", price: 35 },
+    ],
   },
   {
     id: 8,
-    name: "Honey Savewild life 2L",
-    description: "A generous 2-liter bottle of pure Save Wildlife honey.",
-    price: "00",
-    category: "Raw Wild Honey",
-    label: "FAMILY SIZE",
-    image: wildHoney2l,
+    name: "Bee Pollen",
+    description: "Bee pollen in a convenient pack.",
+    price: "25",
+    category: "Bee Pollen",
+    label: "NEW ARRIVAL",
+    image: beePollen,
+    hideSizeSelector: true,
   },
   {
     id: 9,
-    name: "Honey Savewild life 5L",
-    description: "A 5-liter value size of pure Save Wildlife honey.",
-    price: "00",
-    category: "Raw Wild Honey",
-    label: "VALUE SIZE",
-    image: wildHoney5l,
-  },
-  {
-    id: 10,
-    name: "Honey Savewild life ",
-    description: "Pure Save Wildlife honey in a family-size 1-liter bottle.",
-    price: "00",
-    category: "Raw Wild Honey",
-    label: "SAVE WILDLIFE",
-    image: saveWildlifeHoney,
-  },
-  {
-    id: 11,
-    name: "Bird's Nest Beverage",
-    description: "A refreshing ready-to-drink bird's nest beverage.",
-    price: "00",
-    category: "Beverage",
-    label: "READY TO DRINK",
-    image: birdNestDrink,
-  },
-  {
-    id: 12,
-    name: "Honey Toothpaste",
-    description: "Everyday toothpaste featuring honey-inspired ingredients.",
-    price: "00",
-    category: "Personal Care",
-    label: "DAILY CARE",
-    image: honeyToothpaste,
+    name: "Beeswax",
+    description: "Natural beeswax from our beekeeping harvest.",
+    price: 15,
+    category: "Beeswax",
+    label: "NEW ARRIVAL",
+    image: beeswax,
+    hideSizeSelector: true,
   },
 ];
 

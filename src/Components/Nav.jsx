@@ -9,6 +9,7 @@ const navLinks = [
   { name: "Product", to: "/product" },
   { name: "Blog/Tip", to: "/blog" },
   { name: "Our Business", to: "/business" },
+  { name: "Documentary and Interview", to: "/documentary" },
   { name: "About Us", to: "/about" },
   { name: "Our Partner/Client", to: "/partners" },
 ];

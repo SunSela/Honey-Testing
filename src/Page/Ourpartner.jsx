@@ -1,17 +1,21 @@
 import partnerHeroImage from "../assets/Background.jpg";
 import khmerEnterpriseLogo from "../assets/Image/Image_Our_Partner/image1.png";
 import cwsLogo from "../assets/Image/Image_Our_Partner/image2.jpg";
+import capredLogo from "../assets/Image/Image_Our_Partner/image4.jpg";
+import saveCambodiaWildlifeLogo from "../assets/Image/Image_Our_Partner/image_03.png";
 
 const partners = [
   { name: "Khmer Enterprise", logo: khmerEnterpriseLogo },
   { name: "CWS", logo: cwsLogo },
+  { name: "CAPRED", logo: capredLogo },
+  { name: "Save Cambodia's Wildlife", logo: saveCambodiaWildlifeLogo },
 ];
 
 export default function Ourpartner() {
   return (
     <>
       <section
-        className="relative flex min-h-[300px] items-center justify-center bg-cover bg-center px-5 py-16 sm:min-h-[380px] md:min-h-[460px]"
+        className="relative flex min-h-75 items-center justify-center bg-cover bg-center px-5 py-16 sm:min-h-95 md:min-h-115"
         style={{ backgroundImage: `url(${partnerHeroImage})` }}
       >
         <div className="absolute inset-0 bg-black/55" aria-hidden="true" />
@@ -40,7 +44,7 @@ export default function Ourpartner() {
             </h2>
           </header>
 
-          <div className="mx-auto grid max-w-4xl grid-cols-1 gap-6 sm:grid-cols-2 sm:gap-8">
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 sm:gap-8">
             {partners.map((partner) => (
               <article
                 key={partner.name}

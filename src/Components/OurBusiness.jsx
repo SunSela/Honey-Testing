@@ -1,41 +1,29 @@
 import { Link } from "react-router-dom";
-import angelHoneyImage from "../assets/Image/Image_Our_Business/BusinessCards/angel-honey.jpg";
-import birdNestImage from "../assets/Image/Image_Our_Business/BusinessCards/birdnest-beverage.jpg";
-import honeyCombImage from "../assets/Image/Image_Our_Business/BusinessCards/raw-honeycomb.jpg";
-import honeyTubeImage from "../assets/Image/Image_Our_Business/BusinessCards/honey-tube.jpg";
-import forestHoneyImage from "../assets/Image/Image_Our_Business/BusinessCards/wild-forest-honey.jpg";
-import toothpasteImage from "../assets/Image/Image_Our_Business/BusinessCards/honey-wellness.jpg";
+import harvestingImage from "../assets/Image/Image_Our_Business/Hravesting/DSCF7117.jpg";
+import beekeepingImage from "../assets/Image/Image_Our_Business/Beekeeping/DSCF7182.jpg";
+import trainingImage from "../assets/Image/Image_Our_Business/Traning/DSCF6907.jpg";
+import productionImage from "../assets/Image/Image_Our_Business/Hravesting/DSCF7312.jpg";
 
 const businesses = [
   {
     title: "សកម្មភាពយកឃ្មុំ",
     description: "Pure Cambodian honey gathered from forest apiaries.",
-    image: forestHoneyImage,
+    image: harvestingImage,
   },
   {
     title: "សំបុកឃ្មុំធម្មជាតិ",
     description: "Natural honeycomb carefully prepared in its own wax cells.",
-    image: honeyCombImage,
+    image: beekeepingImage,
   },
   {
-    title: "Angel Honey",
+    title: "Traning",
     description: "A smooth, easy-to-use honey in a convenient squeeze bottle.",
-    image: angelHoneyImage,
+    image: trainingImage,
   },
   {
-    title: "Bird's Nest Beverage",
+    title: "ការប្រមូលទឹកឃ្មុំ",
     description: "A ready-to-enjoy drink featuring bird's nest.",
-    image: birdNestImage,
-  },
-  {
-    title: "Honey Toothpaste",
-    description: "A honey-inspired toothpaste made for everyday oral care.",
-    image: toothpasteImage,
-  },
-  {
-    title: "Honey Tube",
-    description: "A portable honey tube for easy serving at home or on the go.",
-    image: honeyTubeImage,
+    image: productionImage,
   },
 ];
 
@@ -69,7 +57,7 @@ export default function OurBusiness() {
                   src={business.image}
                   alt={business.title}
                   loading="lazy"
-                  className="h-full w-full object-contain transition-transform duration-300 group-hover:scale-105"
+                  className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-105"
                 />
               </div>
               <div className="p-5">

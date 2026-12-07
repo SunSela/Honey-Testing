@@ -1,13 +1,27 @@
 import { useState } from "react";
 import { ArrowRight, MapPin, Send } from "lucide-react";
 
+const contactEmail = "Keepstudy011@gmail.com";
+
 export default function FormMessage() {
   const [submitted, setSubmitted] = useState(false);
 
   function handleSubmit(event) {
     event.preventDefault();
+    const formData = new FormData(event.currentTarget);
+    const name = String(formData.get("name") ?? "");
+    const email = String(formData.get("email") ?? "");
+    const subject = String(formData.get("subject") ?? "").trim();
+    const message = String(formData.get("message") ?? "");
+    const emailSubject = encodeURIComponent(
+      subject ? `Website inquiry: ${subject}` : "Website contact request",
+    );
+    const emailBody = encodeURIComponent(
+      `Name: ${name}\nEmail: ${email}\nInquiry type: ${subject || "Not specified"}\n\n${message}`,
+    );
+
+    window.location.href = `mailto:${contactEmail}?subject=${emailSubject}&body=${emailBody}`;
     setSubmitted(true);
-    event.currentTarget.reset();
   }
 
   return (
@@ -146,8 +160,8 @@ export default function FormMessage() {
               </button>
               {submitted && (
                 <p role="status" className="text-sm leading-5 text-amber-200">
-                  Thanks. This demo form is not connected to an email service
-                  yet.
+                  Your email app should open with your request ready. Review it
+                  and press Send to deliver your message.
                 </p>
               )}
             </div>

@@ -99,7 +99,7 @@ export default function About() {
           <img
             src={directorPhoto}
             alt="Son Dypong, Managing Director of SCW3PS CO., LTD"
-            className="h-72 w-full max-w-sm rounded-2xl object-cover object-top shadow-xl sm:h-[360px] md:h-[420px]"
+            className="h-72 w-full max-w-sm rounded-2xl object-cover shadow-xl sm:h-90 md:h-105"
           />
 
           <p className="mt-3 font-bold">Previous Experienced</p>
@@ -161,7 +161,6 @@ export default function About() {
               protecting the natural environment.
             </p>
           </div>
-
           <img
             src={images.bee1}
             alt="Honey bees"

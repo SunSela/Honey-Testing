@@ -1,11 +1,11 @@
-import heroImage from "../assets/Image/Image_Our_Business/Backgroundhero.jpg";
-import communityImage from "../assets/Image/Image_Our_Business/DSCF6777.jpg";
-import productionImage from "../assets/Image/Image_Our_Business/DSCF6792.jpg";
-import honeycombImage from "../assets/Image/Image_Our_Business/DSCF6794.jpg";
-import beekeeperImage from "../assets/Image/Image_Our_Business/DSCF6795.jpg";
-import trainingImage from "../assets/Image/Image_Our_Business/DSCF6796.jpg";
-import teamworkImage from "../assets/Image/Image_Our_Business/DSCF6797.jpg";
-import apiaryImage from "../assets/Image/Image_Our_Business/DSCF6799.jpg";
+import heroImage from "../assets/Image/Image_Our_Business/Background_OurBusiness.jpg";
+import communityImage from "../assets/Image/Image_Our_Business/Traning/DSCF6777.jpg";
+import productionImage from "../assets/Image/Image_Our_Business/Hravesting/DSCF6936 (1).jpg";
+import honeycombImage from "../assets/Image/Image_Our_Business/Traning/DSCF6794.jpg";
+import beekeeperImage from "../assets/Image/Image_Our_Business/Beekeeping/DSCF7053.jpg";
+import trainingImage from "../assets/Image/Image_Our_Business/Traning/DSCF6907.jpg";
+import teamworkImage from "../assets/Image/Image_Our_Business/Traning/bg1.jpg";
+import apiaryImage from "../assets/Image/Image_Our_Business/Beekeeping/DSCF7182.jpg";
 
 const businessImages = {
   hero: heroImage,
@@ -96,7 +96,7 @@ export default function OurBusiness() {
   return (
     <main className="bg-[#e84905]">
       {/* Hero banner */}
-      <section className="relative h-[230px] overflow-hidden sm:h-[350px] md:h-[480px]">
+      <section className="relative h-57.5 overflow-hidden sm:h-87.5 md:h-120">
         <img
           src={businessImages.hero}
           alt="Our Business Activities"
@@ -131,7 +131,7 @@ export default function OurBusiness() {
           <img
             src={businessImages.fire}
             alt="Traditional honey production"
-            className="h-full min-h-[236px] w-full rounded-lg object-cover sm:min-h-[396px] md:min-h-[492px]"
+            className="h-full min-h-59 w-full rounded-lg object-cover sm:min-h-99 md:min-h-123"
           />
         </div>
 

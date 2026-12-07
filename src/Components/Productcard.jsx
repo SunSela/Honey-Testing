@@ -14,17 +14,20 @@ export default function ProductSection() {
             Small-batch honey and pollen, gathered with care from wild forest
             apiaries.
           </p>
-          <button
-            onClick={() => alert("See all blogs")}
-            className="flex shrink-0 items-center gap-2 rounded-full px-5 py-2 text-[10px] font-bold text-white transition hover:bg-[#D69E00] hover:text-black"
+          <Link
+            to="/product"
+            className="mt-4 block w-fit shrink-0 rounded-full bg-amber-500 px-5 py-2 text-left text-[10px] font-bold text-white transition hover:text-black"
           >
-            {" "}
+            See All Products
+          </Link>
+          {/* <button className="flex shrink-0 items-center gap-2 rounded-full px-5 py-2 text-[10px] font-bold text-white transition hover:bg-[#D69E00] hover:text-black">
+            {""}
             See all blogs
-          </button>
+          </button> */}
         </div>
 
         <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-3">
-          {products.slice(0, 6).map((product) => (
+          {products.slice(0, 7).map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
         </div>
@@ -36,7 +39,7 @@ export default function ProductSection() {
 function ProductCard({ product }) {
   return (
     <article className="overflow-hidden rounded-xl border-2 border-[#FFD54A] bg-[#FFF4C7] text-[#171717] transition duration-300 hover:-translate-y-1 hover:shadow-lg">
-      <div className="relative aspect-[4/3] object-fill w-full overflow-hidden bg-[#f5f1e9]">
+      <div className="relative aspect-4/3 object-fill w-full overflow-hidden bg-[#f5f1e9]">
         <img
           src={product.image}
           alt={product.name}
@@ -56,8 +59,8 @@ function ProductCard({ product }) {
             </p>
             <h3 className="mt-1 text-sm font-semibold">{product.name}</h3>
           </div>
-          <span className="text-lg font-bold text-[#171717]">
-            ${product.price}
+          <span className={`font-bold text-[#171717] ${product.price == null ? "text-sm" : "text-lg"}`}>
+            {product.price == null ? "Contact for price" : `$${product.price}`}
           </span>
         </div>
         <p className="mt-2 min-h-10 text-xs leading-5 text-[#45413A]">

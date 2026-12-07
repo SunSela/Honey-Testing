@@ -1,11 +1,12 @@
 import BlogSection from "../Components/BlogsSection";
+// import HoneySaveWildlifeArticles from "../Components/HoneySaveWildlifeArticles";
 import blogHeroImage from "../assets/Image/ImageBlog/Blog3.jpeg";
 
 export default function Ourblog() {
   return (
     <>
       <section
-        className="relative flex min-h-[500px] items-center justify-center bg-cover bg-center px-5 py-16 sm:min-h-[380px] md:min-h-[460px]"
+        className="relative flex min-h-125 items-center justify-center bg-cover bg-center px-5 py-16 sm:min-h-95 md:min-h-115"
         style={{ backgroundImage: `url(${blogHeroImage})` }}
       >
         <div className="absolute inset-0 bg-black/60" aria-hidden="true" />
@@ -26,6 +27,8 @@ export default function Ourblog() {
       <div className="mx-auto max-w-7xl px-5 py-10 sm:px-6 sm:py-14">
         <BlogSection showAll showHeader={false} />
       </div>
+
+      {/* <HoneySaveWildlifeArticles /> */}
     </>
   );
 }

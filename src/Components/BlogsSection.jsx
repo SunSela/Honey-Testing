@@ -158,7 +158,7 @@ export default function BlogSection({ showAll = false, showHeader = true }) {
               className="flex shrink-0 items-center gap-2 rounded-full bg-black px-5 py-2 text-[10px] font-bold text-[#FFD52D] transition hover:bg-[#D69E00] hover:text-black"
             >
               See all
-              <span className="text-sm">›</span>
+              <span className="text-sm"></span>
             </button>
           )}
         </div>

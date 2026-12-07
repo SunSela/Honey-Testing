@@ -1,9 +1,9 @@
 import { useEffect, useState } from "react";
 import { ArrowRight, Play, X } from "lucide-react";
-import myBackground from "../assets/Image/Image_Our_Business/Backgroundhero.jpg"; // background image
+import myBackground from "../assets/Image/Image_Our_Business/Background_OurBusiness.jpg";
 
-const storyVideoUrl =
-  "https://www.youtube-nocookie.com/embed/TzjP6FyXdb0?autoplay=1&rel=0";
+const storyVideoUrl = "https://www.facebook.com/reel/2739819649707322";
+const storyEmbedUrl = `https://www.facebook.com/plugins/video.php?href=${encodeURIComponent(storyVideoUrl)}&show_text=false&autoplay=true`;
 
 export default function Hero() {
   const [isVideoOpen, setIsVideoOpen] = useState(false);
@@ -107,14 +107,22 @@ export default function Hero() {
             </button>
             <div className="aspect-video w-full">
               <iframe
-                src={storyVideoUrl}
-                title="Our Bee, Our Community video story"
+                src={storyEmbedUrl}
+                title="Our Bee, Our Community video story on Facebook"
                 className="h-full w-full"
-                allow="autoplay; encrypted-media; picture-in-picture; web-share"
+                allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"
                 referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
               />
             </div>
+            <a
+              href={storyVideoUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="block px-4 py-3 text-center text-sm text-white/75 underline underline-offset-4 hover:text-white"
+            >
+              If the video doesn't load, watch it on Facebook
+            </a>
           </div>
         </div>
       )}
