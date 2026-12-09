@@ -1,7 +1,6 @@
 import { Play } from "lucide-react";
 import HoneySaveWildlifeArticles from "../Components/HoneySaveWildlifeArticles";
 import documentaryHero from "../assets/Image/Image_Our_Business/Background_OurBusiness.jpg";
-import beeFarmVideo from "../assets/Video/BEE FARM sub title Final.mov";
 import communityImage from "../assets/Image/Image_Our_Business/Traning/DSCF6777.jpg";
 import productionImage from "../assets/Image/Image_Our_Business/Hravesting/DSCF6936 (1).jpg";
 import beekeeperImage from "../assets/Image/Image_Our_Business/Beekeeping/DSCF7053.jpg";
@@ -99,16 +98,10 @@ export default function DocumentaryInterview() {
       <section
         className="relative flex min-h-screen items-center justify-center overflow-hidden px-5 py-16"
       >
-        <video
-          src={beeFarmVideo}
-          autoPlay
-          muted
-          loop
-          playsInline
-          preload="metadata"
-          poster={documentaryHero}
+        <img
+          src={documentaryHero}
+          alt=""
           aria-hidden="true"
-          tabIndex={-1}
           className="pointer-events-none absolute inset-0 z-0 h-full w-full object-cover"
         />
         <div className="absolute inset-0 z-10 bg-black/60" aria-hidden="true" />
