@@ -16,6 +16,7 @@ const formatPrice = (price) =>
     currency: "USD",
   }).format(price);
 
+//
 function getOptions(product) {
   if (!product) return [];
 
@@ -31,6 +32,8 @@ function getOptions(product) {
   const price = Number(product.price);
   return Number.isFinite(price) ? [{ size: "Standard", price }] : [];
 }
+
+//
 
 export default function OrderPage() {
   const [searchParams] = useSearchParams();
@@ -48,6 +51,7 @@ export default function OrderPage() {
     phone: "",
     address: "",
   });
+
   const [orderMessage, setOrderMessage] = useState("");
   const [channelLink, setChannelLink] = useState("");
   const [statusMessage, setStatusMessage] = useState("");
@@ -74,6 +78,7 @@ export default function OrderPage() {
     if (!form?.reportValidity()) return;
     if (!product || !selectedOption) return;
 
+    //
     const message =
       channel === "telegram"
         ? [
@@ -104,6 +109,7 @@ export default function OrderPage() {
             `Unit price: ${formatPrice(selectedOption.price)}`,
             `Total: ${formatPrice(total)}`,
           ].join("\n");
+    //
 
     let shareUrl;
     let channelName;
@@ -360,7 +366,8 @@ export default function OrderPage() {
                 <h3 className="font-bold text-white">Telegram</h3>
               </div>
               <p className="mt-3 flex-1 text-sm leading-6 text-white/70">
-                Open the business Telegram chat with your order details prefilled.
+                Open the business Telegram chat with your order details
+                prefilled.
               </p>
               <button
                 type="button"
